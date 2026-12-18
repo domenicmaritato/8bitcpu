@@ -18,8 +18,8 @@ https://github.com/user-attachments/assets/a0d0dfbf-7c9f-4a32-90b6-ae279b0d49c4
 
 ## Downloads
 
-- [CPU Circuit (.circ)](./dmm279_proj2.circ)
-- [Logisim Evolution](https://github.com/logisim-evolution/logisim-evolution/releases/latest)
+- [Download 8-Bit CPU v1.0](https://github.com/domenicmaritato/8bitcpu/releases/tag/v1.0)
+- [Download Logisim Evolution](https://github.com/logisim-evolution/logisim-evolution/releases/latest)
 
 ## How to Run
 
